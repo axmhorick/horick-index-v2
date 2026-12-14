@@ -22,6 +22,7 @@ jobs:
         run: |
           mkdir -p site
           unzip -o horick-index-coaching-alpha.zip -d site
+          cp gameday-3d.html site/
           test -f site/index.html
           touch site/.nojekyll
 
